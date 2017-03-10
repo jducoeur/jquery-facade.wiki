@@ -1,5 +1,3 @@
-# How to use the **trigger** and **on** methods
-
 To register and send data through the trigger and on method one must register an event to a dom element.  The Document object will be used in this example.
 
 Assuming you've included the jquery-facade library, include the scalajs-dom library in the project's build.sbt
